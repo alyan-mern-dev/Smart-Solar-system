@@ -13,7 +13,7 @@ import { Link } from "react-router-dom";
 import { motion } from "motion/react";
 import Nave from "../component/Nave";
 import Footer from "../component/Footer";
-import imgb from "../assets/bu1.jpg";
+import imgb from "../assets/bu1.webp";
 import imge from "../assets/p12.webp";
 
 // =========================================================
