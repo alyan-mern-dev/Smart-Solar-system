@@ -1,14 +1,14 @@
 import React from 'react'
 import Nave from '../component/Nave'
-import Solarpl from '../component/Solarpl'
 import ScrollTop from '../component2/ScrollTop'
+import SolarPl from '../component/SolarPl'
 
 function Plan() {
   return (
      <>
      <ScrollTop />
     <Nave lightPage={true} />
-    <Solarpl/>
+    <SolarPl/>
     </>
   )
 }
